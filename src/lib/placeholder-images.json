@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "kitchen-mixer",
+      "description": "A stylish stand mixer on a kitchen counter.",
+      "imageUrl": "https://images.unsplash.com/photo-1685397167488-3cbea13b9712?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8a2l0Y2hlbiUyMG1peGVyfGVufDB8fHx8MTc2ODg3NTIwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kitchen mixer"
+    },
+    {
+      "id": "baby-stroller",
+      "description": "A modern baby stroller.",
+      "imageUrl": "https://images.unsplash.com/photo-1635847152960-491679db3f33?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxiYWJ5JTIwc3Ryb2xsZXJ8ZW58MHx8fHwxNzY4ODc1MjA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "baby stroller"
+    },
+    {
+      "id": "coffee-machine",
+      "description": "An espresso machine making coffee.",
+      "imageUrl": "https://images.unsplash.com/photo-1461988091159-192b6df7054f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb2ZmZWUlMjBtYWNoaW5lfGVufDB8fHx8MTc2ODg2NjgyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coffee machine"
+    },
+    {
+      "id": "bookshelf",
+      "description": "A wooden bookshelf filled with books.",
+      "imageUrl": "https://images.unsplash.com/photo-1603058817990-2b9a9abbce86?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxib29rc2hlbGZ8ZW58MHx8fHwxNzY4ODE2NzM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bookshelf"
+    },
+    {
+      "id": "drone",
+      "description": "A high-tech drone flying.",
+      "imageUrl": "https://images.unsplash.com/photo-1609464474585-b353aaa64dc6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkcm9uZSUyMGZseWluZ3xlbnwwfHx8fDE3Njg4NjkxNjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "drone flying"
+    },
+    {
+      "id": "crib",
+      "description": "A white baby crib in a nursery.",
+      "imageUrl": "https://images.unsplash.com/photo-1639751907353-3629fc00d2b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxiYWJ5JTIwY3JpYnxlbnwwfHx8fDE3Njg4NzUyMDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "baby crib"
+    },
+    {
+      "id": "towels",
+      "description": "A stack of fluffy white towels.",
+      "imageUrl": "https://images.unsplash.com/photo-1639298107786-fc9e5880016f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3aGl0ZSUyMHRvd2Vsc3xlbnwwfHx8fDE3Njg4NzUyMDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white towels"
+    },
+    {
+      "id": "board-game",
+      "description": "A family playing a board game.",
+      "imageUrl": "https://images.unsplash.com/photo-1585504198199-20277593b94f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxib2FyZCUyMGdhbWV8ZW58MHx8fHwxNzY4ODQwMjAyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "board game"
+    }
+  ]
 }
